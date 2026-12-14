@@ -114,6 +114,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 <!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
 
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L1 · Kích hoạt tuần đầu (W1 Activation), hiện 34% (4.080/12.000 người ghi xong biên bản ngày đầu), màu VÀNG (cùng với L2 Đợt 3 tụt xuống 20% ở W4 và 13% ở W6).
+- Luật chạy đầu tiên: Luật 2 ⏹ (vì L2 Đợt 3 sau chiến dịch quảng cáo lớn đã tụt mạnh xuống 20% ở W4 và 13% ở W6, dưới ngưỡng Đỏ < 15%; sẽ kích hoạt ngay nếu Đợt 4 lặp lại).
+- Tôi sẽ KHÔNG: Không đổ thêm tiền quảng cáo hay xây thêm tính năng phụ để che lấp tình trạng người dùng bỏ app sau tuần đầu.
